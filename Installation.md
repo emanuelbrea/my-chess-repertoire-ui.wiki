@@ -16,5 +16,7 @@ By the end of the document you will be able to launch MyChessRepertoire in your 
 
 4. MyChessRepertoire is hosted using AWS and uses AWS amplify CLI. You can read more in https://docs.amplify.aws/cli/ . 
 To use the application, you will need to request access to the user credentials.
+
+***
   
 5. Start the application running: `npm run start`. Make sure that you have the back end running on http://localhost:5000 
